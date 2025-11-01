@@ -1,0 +1,27 @@
+:root {
+  /*? <==== base colors ===> */
+  --color-primary: #cc312d;
+  --color-secondary: #2f0d0c;
+  --color-gray: #f7f7f7;
+  --color-background: #ffffff;
+
+  /*? <==== profile section ===>  */
+  --color-profile-text: #130505;
+
+  /*? <==== header text ====>  */
+  --color-orders-header: #292929;
+  /*? <==== status colors ====> */
+  /* status backgrounds  */
+  --color-status-pending: rgba(68, 140, 249, 0.1);
+  --color-status-delivered: rgba(27, 172, 68, 0.1);
+  --color-status-returned: rgba(23, 23, 23, 0.1);
+  --color-status-canceled: rgba(229, 48, 63, 0.1);
+  /* status text */
+  --color-status-pending-text: #2e7af1;
+  --color-status-primary-text: #2b2d42;
+  --color-status-sec-text: #494a48;
+
+  /*? <=== order section ===> */
+  --color-order-primary-text: #190d03;
+  --color-order-sec-text: #606060;
+}
